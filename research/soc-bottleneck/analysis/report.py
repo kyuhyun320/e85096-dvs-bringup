@@ -11,20 +11,27 @@ STAGES = 'raw bayer lut rgb fb qbuf'.split()
 COLORS = ['#116195', '#009785', '#d77624', '#7445a2', '#c64561', '#546371']
 
 
-def profile(folder):
-    path, = folder.glob('profile*.csv')
+def frames(path):
     with path.open() as stream:
         rows = list(csv.DictReader(stream))
     assert [int(r['frame']) for r in rows] == list(range(600))
     rows = rows[30:]
     times = [int(r['timestamp_ns']) for r in rows]
     assert all(a < b for a, b in zip(times, times[1:]))
+    fps = (len(times)-1)*1e9 / (times[-1]-times[0])
+    errors = sum(bool(int(r['flags']) & 64) for r in rows)
+    return rows, fps, errors
+
+
+def profile(folder):
+    path, = folder.glob('profile*.csv')
+    rows, fps, errors = frames(path)
     stages = [[int(r[s+'_ns']) / 1e6 for s in STAGES] for r in rows]
     normal = [sum(v) for v, r in zip(stages, rows) if r['lut_updated'] == '0']
     perf = (folder / 'perf.txt').read_text()
     def count(event):
         return int(re.search(r'(?m)^ *([0-9,]+) +'+event+r'\b', perf)[1].replace(',', '')) / 1e9
-    return [569e9 / (times[-1]-times[0]), sum(bool(int(r['flags']) & 64) for r in rows),
+    return [fps, errors,
             mean(map(sum, stages)), mean(normal), count('cycles'), count('instructions'),
             *map(mean, zip(*stages))]
 
@@ -61,7 +68,7 @@ def plot(name, title, labels, series, stacked=False):
             if stacked:
                 base -= h
             elif len(labels)<=5:
-                label(left+w/2, base-h-6, f'{value:.3f}', 'middle', 13)
+                label(left+w/2, base-h-6, f'{value:.1f}' if w < 50 else f'{value:.3f}', 'middle', 13)
         if stacked:
             label(x, base-6, f'{sum(group):.3f}', 'middle')
     (ROOT/'figures'/f'{name}.svg').write_text('\n'.join(svg+['</g></svg>','']))
@@ -77,6 +84,12 @@ with (ROOT/'summary.csv').open('w', newline='') as stream:
     writer = csv.writer(stream, lineterminator='\n')
     writer.writerow(['run','fps','errors','total_ms','normal_ms','cycles_B','instructions_B',
                      *(s+'_ms' for s in STAGES)])
+    capture, capture_fps, capture_errors = frames(DATA/'src'/'capture-1920x1080.csv')
+    assert all(int(r[k+'_ns']) == 0 for r in capture for k in STAGES[:-1])
+    # No live pipeline or matching PMU run. Only QBUF is timed.
+    writer.writerow(['Capture Only', round(capture_fps, 9), capture_errors,
+                     *([''] * (4 + len(STAGES) - 1)),
+                     round(mean(int(r['qbuf_ns']) for r in capture)/1e6, 9)])
     for key, row in results.items():
         writer.writerow([key, *(round(v, 9) for v in row)])
 
@@ -92,7 +105,7 @@ plot('pmu','Process counters | billions per 600-frame run',versions,
      {'Cycles':values(4),'Instructions':values(5)})
 plot('contention','Contention and recovery | C0 = 100',loads,
      {key:[100*x/results['C0'][i] for x in values(i,loads)]
-      for key,i in [('Non-LUT-update time',3),('Cycles',4)]})
+      for key,i in [('Non-LUT-update time',3),('Cycles',4),('Instructions',5)]})
 lat, bw = (memory/'memory-baseline.txt').read_text().strip().split('BANDWIDTH')
 latency = list(csv.reader(lat.strip().splitlines()[2:]))
 bandwidth = list(csv.reader(bw.strip().splitlines()[1:]))

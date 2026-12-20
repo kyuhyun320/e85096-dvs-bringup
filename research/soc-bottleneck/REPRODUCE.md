@@ -16,16 +16,43 @@ python3 research/soc-bottleneck/analysis/report.py
 
 | 입력 | 사용 범위 |
 |---|---|
+| [src/capture-1920x1080.csv](data/src/capture-1920x1080.csv) | Capture Only의 FPS, 오류 버퍼 수, QBUF 평균 |
 | pmu-study/v1 … v5 | 각 profile CSV와 perf.txt |
 | monitoring-v5/v4, v5 | dvfs.txt 전체 |
 | memory-study/memory-baseline.txt | LATENCY와 BANDWIDTH 표 |
 | memory-study/contention-20260427-201705 | C0, C1, C2, C4, C0R의 profile CSV와 perf.txt |
 
-baseline의 system-wide PMU, monitoring의 별도 프로파일, src에 남은 CSV 및 recovery-check는 표에 섞지 않았다. 경합 회복은 같은 실행의 C0R로 판단했다.
+Capture Only는 Live와 같은 방식으로 프레임 30–599를 집계한다. [요약표](summary.csv)에서 실행하지 않은 Live 단계와 대응하는 측정이 없는 PMU 항목은 빈칸으로 남겼다.
 
-## 보드에서 사용한 절차
+baseline의 system-wide PMU, monitoring의 별도 프로파일, src에 남은 다른 CSV 및 recovery-check는 표에 섞지 않았다. 경합 회복은 같은 실행의 C0R로 판단했다.
 
-교수님 원본과 이를 수정한 V1~V5 Python 캡처 코드는 배포 대상에서 제외했다. 보드 실행에는 해당 파일을 사용 권한이 있는 별도 보관본에서 준비해야 한다. 아래는 저장소 루트에서 보관 소스로 절차를 재구성한 예시다. 원래 컴파일 옵션과 패키지 버전은 로그에 없다. 기존 측정 폴더를 보호하기 위해 새 작업 디렉터리를 사용한다. OV5647과 HDMI가 이미 동작하는 동일 환경에서 Python 3, NumPy, C 컴파일러, perf, taskset, Bash 및 장치와 PMU 접근 권한이 필요하다. 캡처 프로그램은 printk 설정을 일시 변경하므로 전용 실험 환경에서만 사용한다.
+## Mac에서 Linux ARM64용 교차 컴파일
+
+Mac의 RGB·FB 빌드 명령 기록에서 Docker의 `linux/amd64` 플랫폼, `debian:12`, `aarch64-linux-gnu-gcc`, `-O3 -mcpu=cortex-a55 -shared -fPIC`를 확인했다. 보관한 공유 라이브러리 두 개와 memory_bench는 모두 AArch64 ELF이며 GCC 식별 문자열은 `GCC: (Debian 12.2.0-14) 12.2.0`이다. memory_bench의 원래 명령은 확인되지 않아 아래 예시에서는 같은 CPU 최적화 옵션을 적용했다. Debian 12의 현재 패키지 버전은 당시와 다를 수 있다.
+
+저장소 루트에서 다음 명령으로 새 출력 디렉터리에 빌드한다. 생성된 파일 세 개를 보드의 빈 디렉터리로 복사하고, 보드에서 그 경로를 환경 변수 `ARM_BUILD`로 지정한다.
+
+```bash
+set -eu
+out=$(mktemp -d)
+docker run --rm --platform linux/amd64 \
+    -v "$PWD/research/soc-bottleneck:/study:ro" -v "$out:/out" debian:12 \
+    bash -ec '
+        apt-get update
+        apt-get install -y gcc-aarch64-linux-gnu libc6-dev-arm64-cross
+        for lib in rgb_convert fb_blit; do
+            aarch64-linux-gnu-gcc -O3 -mcpu=cortex-a55 -shared -fPIC \
+                "/study/src/$lib.c" -o "/out/lib$lib.so"
+        done
+        aarch64-linux-gnu-gcc -O3 -mcpu=cortex-a55 \
+            /study/memory-study/memory_bench.c -o /out/memory_bench
+    '
+echo "$out"
+```
+
+## 보드 실행 절차
+
+교수님 원본과 이를 수정한 V1~V5 Python 캡처 코드는 배포 대상에서 제외했다. 보드 실행에는 해당 파일을 사용 권한이 있는 별도 보관본에서 준비해야 한다. 아래는 저장소 루트에서 보관 소스로 절차를 재구성한 예시다. 기존 측정 폴더를 보호하기 위해 새 작업 디렉터리를 사용한다. OV5647과 HDMI가 이미 동작하는 동일 환경에서 Python 3, NumPy, perf, taskset, Bash 및 장치와 PMU 접근 권한이 필요하다. 캡처 프로그램은 printk 설정을 일시 변경하므로 전용 실험 환경에서만 사용한다.
 
 ```bash
 set -eu
@@ -33,12 +60,11 @@ archive="$HOME/benchmark"
 work=$(mktemp -d)
 mkdir "$work/src" "$work/memory-study"
 study="$PWD/research/soc-bottleneck"
-cp "$archive"/src/ov5647-bench*.py "$study"/src/{rgb_convert,fb_blit}.c "$work/src/"
-cp "$study"/memory-study/{memory_bench.c,memory_stress.py,run_contention.sh} "$work/memory-study/"
-cd "$work/src"
-for lib in rgb_convert fb_blit; do
-    cc -O3 -shared -fPIC "$lib.c" -o "lib$lib.so"
-done
+cp "$archive"/src/ov5647-bench*.py "$ARM_BUILD"/{librgb_convert,libfb_blit}.so "$work/src/"
+cp "$study"/memory-study/{memory_stress.py,run_contention.sh} "$ARM_BUILD/memory_bench" "$work/memory-study/"
+mkdir "$work/capture-only"
+cd "$work/capture-only"
+python3 "$work/src/ov5647-bench.py" -W 1920 -H 1080 --live --bench capture -n 600 -b 8
 suffixes=("" -reuse -cached -c-rgb -c-fb)
 for i in 0 1 2 3 4; do
     dir="$work/pmu-study/v$((i+1))"
@@ -49,9 +75,8 @@ for i in 0 1 2 3 4; do
         -W 1920 -H 1080 --live --bench profile -n 600 -b 8 >capture.txt 2>&1
 done
 cd "$work/memory-study"
-cc -O3 memory_bench.c -o memory_bench
-./memory_bench >memory-baseline.txt
+taskset -c 2 ./memory_bench >memory-baseline.txt
 bash run_contention.sh
 ```
 
-경합 스크립트는 복사 프로세스별 READY 확인 후 3초 대기하고 CPU 2에서 V5를 실행한다. 각 조건이 끝나면 부하를 정리하고 5초 대기한다. 별도 DVFS 기록은 V4와 V5 각각 1200프레임 프로파일에 대응한다. 수집 명령과 시작 오프셋이 백업에 없어 위 예시는 DVFS 로그를 새로 만들지 않는다. 원래 DVFS 비교는 보관 로그로 재생성한다.
+보관한 V1 코드에서 `--live`는 CSV 기록 경로를 선택하고 `--bench capture`는 변환과 표시를 생략한다. 메모리 계층 벤치마크는 CPU 2에 고정해 실행한다. 경합 스크립트는 복사 프로세스별 READY 확인 후 3초 대기하고 CPU 2에서 V5를 실행한다. 각 조건이 끝나면 부하를 정리하고 5초 대기한다. 별도 DVFS 기록은 V4와 V5 각각 1200프레임 프로파일에 대응한다. 수집 명령과 시작 오프셋이 백업에 없어 위 예시는 DVFS 로그를 새로 만들지 않는다. 원래 DVFS 비교는 보관 로그로 재생성한다.
