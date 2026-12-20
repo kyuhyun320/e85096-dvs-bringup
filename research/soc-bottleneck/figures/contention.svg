@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430">
+<rect width="100%" height="100%" fill="#f6f9fc"/>
+<g font-family="Arial,sans-serif" fill="#18344b" font-size="15">
+<text x="32" y="39" text-anchor="start" font-size="24">Contention and recovery | C0 = 100</text>
+<rect x="35" y="61" width="15" height="15" fill="#116195"/>
+<text x="57" y="74" text-anchor="start" font-size="15">Non-LUT-update time</text>
+<rect x="472" y="61" width="15" height="15" fill="#009785"/>
+<text x="494" y="74" text-anchor="start" font-size="15">Cycles</text>
+<text x="76" y="373" text-anchor="end" font-size="15">0.0</text>
+<path d="M84 368 H935" stroke="#cfdae5"/>
+<text x="76" y="307" text-anchor="end" font-size="15">48.8</text>
+<path d="M84 302 H935" stroke="#cfdae5"/>
+<text x="76" y="241" text-anchor="end" font-size="15">97.5</text>
+<path d="M84 236 H935" stroke="#cfdae5"/>
+<text x="76" y="175" text-anchor="end" font-size="15">146.3</text>
+<path d="M84 170 H935" stroke="#cfdae5"/>
+<text x="76" y="109" text-anchor="end" font-size="15">195.1</text>
+<path d="M84 104 H935" stroke="#cfdae5"/>
+<text x="169.0" y="398" text-anchor="middle" font-size="14">C0</text>
+<rect x="108.65" y="232.6517104231275" width="59.349999999999994" height="135.3482895768725" fill="#116195"/>
+<text x="138.825" y="226.6517104231275" text-anchor="middle" font-size="13">100.000</text>
+<rect x="169.0" y="232.6517104231275" width="59.349999999999994" height="135.3482895768725" fill="#009785"/>
+<text x="199.175" y="226.6517104231275" text-anchor="middle" font-size="13">100.000</text>
+<text x="339.0" y="398" text-anchor="middle" font-size="14">C1</text>
+<rect x="278.65" y="222.87533225765932" width="59.349999999999994" height="145.12466774234068" fill="#116195"/>
+<text x="308.825" y="216.87533225765932" text-anchor="middle" font-size="13">107.223</text>
+<rect x="339.0" y="187.96663948919496" width="59.349999999999994" height="180.03336051080504" fill="#009785"/>
+<text x="369.175" y="181.96663948919496" text-anchor="middle" font-size="13">133.015</text>
+<text x="509.0" y="398" text-anchor="middle" font-size="14">C2</text>
+<rect x="448.65" y="216.99339359597374" width="59.349999999999994" height="151.00660640402626" fill="#116195"/>
+<text x="478.825" y="210.99339359597374" text-anchor="middle" font-size="13">111.569</text>
+<rect x="509.0" y="163.9963613619446" width="59.349999999999994" height="204.0036386380554" fill="#009785"/>
+<text x="539.175" y="157.9963613619446" text-anchor="middle" font-size="13">150.725</text>
+<text x="679.0" y="398" text-anchor="middle" font-size="14">C4</text>
+<rect x="618.65" y="203.34357075829396" width="59.349999999999994" height="164.65642924170604" fill="#116195"/>
+<text x="648.8249999999999" y="197.34357075829396" text-anchor="middle" font-size="13">121.654</text>
+<rect x="679.0" y="123.55555555555557" width="59.349999999999994" height="244.44444444444443" fill="#009785"/>
+<text x="709.175" y="117.55555555555557" text-anchor="middle" font-size="13">180.604</text>
+<text x="849.0" y="398" text-anchor="middle" font-size="14">C0R</text>
+<rect x="788.65" y="233.5993959973598" width="59.349999999999994" height="134.4006040026402" fill="#116195"/>
+<text x="818.8249999999999" y="227.5993959973598" text-anchor="middle" font-size="13">99.300</text>
+<rect x="849.0" y="231.42879202834646" width="59.349999999999994" height="136.57120797165354" fill="#009785"/>
+<text x="879.175" y="225.42879202834646" text-anchor="middle" font-size="13">100.904</text>
+</g></svg>

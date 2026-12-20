@@ -1,0 +1,36 @@
+[ 1412.12] S_INPUT 0x10201, sensor size 1296x972, S_FMT 10-bit on both nodes
+[ 1412.13] ss1 (leader): 16 buffers, 2 plane(s) [1586304, 51200]
+[ 1412.13] ss1vc0: 8 buffers, 2 plane(s) [1586304, 51200]
+[ 1412.13] STREAMON vc0 + leader
+[ 1412.14] queued, sensor stream on
+[ 1413.99] live: 30 frames, 19.4 fps
+[ 1415.35] live: 60 frames, 21.9 fps
+[ 1416.73] live: 90 frames, 21.8 fps
+[ 1418.09] live: 120 frames, 22.1 fps
+[ 1419.63] live: 150 frames, 19.4 fps
+[ 1421.00] live: 180 frames, 21.9 fps
+[ 1422.55] live: 210 frames, 19.4 fps
+[ 1423.91] live: 240 frames, 22.0 fps
+[ 1425.46] live: 270 frames, 19.4 fps
+[ 1426.83] live: 300 frames, 21.9 fps
+[ 1428.38] live: 330 frames, 19.4 fps
+[ 1429.75] live: 360 frames, 21.9 fps
+[ 1431.29] live: 390 frames, 19.4 fps
+[ 1432.68] live: 420 frames, 21.7 fps
+[ 1434.23] live: 450 frames, 19.3 fps
+[ 1435.60] live: 480 frames, 21.9 fps
+[ 1437.17] live: 510 frames, 19.1 fps
+[ 1438.53] live: 540 frames, 22.0 fps
+[ 1440.09] live: 570 frames, 19.3 fps
+[ 1441.46] live: 600 frames, 21.9 fps
+[ 1443.01] live: 630 frames, 19.3 fps
+[ 1444.39] live: 660 frames, 21.9 fps
+[ 1445.93] live: 690 frames, 19.4 fps
+[ 1447.29] live: 720 frames, 22.1 fps
+[ 1448.86] live: 750 frames, 19.1 fps
+[ 1450.22] live: 780 frames, 22.1 fps
+[ 1451.78] live: 810 frames, 19.3 fps
+[ 1453.15] live: 840 frames, 21.9 fps
+[ 1454.72] live: 870 frames, 19.1 fps
+[ 1456.08] live: 900 frames, 22.0 fps
+[ 1461.30] stopped after 48.9 s, 920 VC0 frame(s)

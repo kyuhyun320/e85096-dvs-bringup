@@ -1,0 +1,15 @@
+READY
+Copy: 3.186 GB/s
+Copy: 3.170 GB/s
+Copy: 2.908 GB/s
+Copy: 2.901 GB/s
+Copy: 2.900 GB/s
+Copy: 2.900 GB/s
+Copy: 2.899 GB/s
+Copy: 2.900 GB/s
+Copy: 2.895 GB/s
+Copy: 2.900 GB/s
+Copy: 2.900 GB/s
+Copy: 2.962 GB/s
+Copy: 3.188 GB/s
+Copy: 3.177 GB/s

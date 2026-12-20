@@ -1,3 +1,19 @@
+# Hierarchical Bottleneck Analysis and Data Path Optimization of Real-Time Video Processing on Exynos 850 SoC
+
+첨단SoC 개인 연구 · E850-96 / OV5647 / 1920×1080 RAW10 센서 입력 → 960×540 RGB 변환 → 확대 후 HDMI 출력
+
+**12.763 → 30.618 FPS** · 평균 처리 시간 **77.118 → 20.184 ms** · 오류 플래그 버퍼 **398 → 0** (각 570개)
+
+RAW 작업 배열 재사용만으로는 처리율이 개선되지 않았다. 캐시 가능한 입력 버퍼로 전환한 뒤 RGB 변환과 프레임버퍼 출력을 차례로 C로 옮겨 약 30 FPS에 도달했다. 별도 경합 실험에서는 FPS가 유지됐지만 일반 프레임 처리 시간이 21.65% 늘었다.
+
+[연구 결과와 그래프](research/soc-bottleneck/README.md) · [실험 환경과 재현 방법](research/soc-bottleneck/REPRODUCE.md) · [측정 요약 CSV](research/soc-bottleneck/summary.csv)
+
+공개 데이터로 그래프와 표를 재생성할 수 있다. 전체 보드 실험에는 공개본에서 제외한 Python 캡처 코드가 필요하다.
+
+![Pipeline stages](research/soc-bottleneck/figures/stages.svg)
+
+---
+
 # E850-96 DVS Bring-up
 
 Experimental DVS sensor bring-up project for the Linaro E850-96

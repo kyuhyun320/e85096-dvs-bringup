@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430">
+<rect width="100%" height="100%" fill="#f6f9fc"/>
+<g font-family="Arial,sans-serif" fill="#18344b" font-size="15">
+<text x="32" y="39" text-anchor="start" font-size="24">DVFS | mean sampled frequency (MHz)</text>
+<rect x="35" y="61" width="15" height="15" fill="#116195"/>
+<text x="57" y="74" text-anchor="start" font-size="15">policy0</text>
+<rect x="326" y="61" width="15" height="15" fill="#009785"/>
+<text x="348" y="74" text-anchor="start" font-size="15">policy4</text>
+<rect x="617" y="61" width="15" height="15" fill="#d77624"/>
+<text x="639" y="74" text-anchor="start" font-size="15">devfreq_mif</text>
+<text x="76" y="373" text-anchor="end" font-size="15">0.0</text>
+<path d="M84 368 H935" stroke="#cfdae5"/>
+<text x="76" y="307" text-anchor="end" font-size="15">540.5</text>
+<path d="M84 302 H935" stroke="#cfdae5"/>
+<text x="76" y="241" text-anchor="end" font-size="15">1,081.1</text>
+<path d="M84 236 H935" stroke="#cfdae5"/>
+<text x="76" y="175" text-anchor="end" font-size="15">1,621.6</text>
+<path d="M84 170 H935" stroke="#cfdae5"/>
+<text x="76" y="109" text-anchor="end" font-size="15">2,162.2</text>
+<path d="M84 104 H935" stroke="#cfdae5"/>
+<text x="296.5" y="398" text-anchor="middle" font-size="14">V4</text>
+<rect x="145.625" y="123.5555555555556" width="99.58333333333333" height="244.4444444444444" fill="#116195"/>
+<text x="195.91666666666666" y="117.5555555555556" text-anchor="middle" font-size="13">2002.000</text>
+<rect x="246.20833333333331" y="283.55555555555554" width="99.58333333333333" height="84.44444444444443" fill="#009785"/>
+<text x="296.5" y="277.55555555555554" text-anchor="middle" font-size="13">691.600</text>
+<rect x="346.79166666666663" y="180.08791208791212" width="99.58333333333333" height="187.91208791208788" fill="#d77624"/>
+<text x="397.0833333333333" y="174.08791208791212" text-anchor="middle" font-size="13">1539.000</text>
+<text x="721.5" y="398" text-anchor="middle" font-size="14">V5</text>
+<rect x="570.625" y="162.88691697191703" width="99.58333333333333" height="205.11308302808297" fill="#116195"/>
+<text x="620.9166666666666" y="156.88691697191703" text-anchor="middle" font-size="13">1679.876</text>
+<rect x="671.2083333333334" y="301.33333333333337" width="99.58333333333333" height="66.66666666666666" fill="#009785"/>
+<text x="721.5" y="295.33333333333337" text-anchor="middle" font-size="13">546.000</text>
+<rect x="771.7916666666666" y="215.5641025641026" width="99.58333333333333" height="152.4358974358974" fill="#d77624"/>
+<text x="822.0833333333333" y="209.5641025641026" text-anchor="middle" font-size="13">1248.450</text>
+</g></svg>

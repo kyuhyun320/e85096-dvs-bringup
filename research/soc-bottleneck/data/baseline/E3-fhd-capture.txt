@@ -1,0 +1,26 @@
+[ 1468.83] S_INPUT 0x10201, sensor size 1920x1080, S_FMT 10-bit on both nodes
+[ 1468.85] ss1 (leader): 16 buffers, 2 plane(s) [2592000, 51200]
+[ 1468.86] ss1vc0: 8 buffers, 2 plane(s) [2592000, 51200]
+[ 1468.86] STREAMON vc0 + leader
+[ 1468.86] queued, sensor stream on
+[ 1471.68] live: 30 frames, 11.9 fps
+[ 1473.89] live: 60 frames, 13.6 fps
+[ 1476.09] live: 90 frames, 13.6 fps
+[ 1478.29] live: 120 frames, 13.7 fps
+[ 1480.80] live: 150 frames, 11.9 fps
+[ 1483.00] live: 180 frames, 13.6 fps
+[ 1485.52] live: 210 frames, 11.9 fps
+[ 1487.73] live: 240 frames, 13.6 fps
+[ 1490.24] live: 270 frames, 11.9 fps
+[ 1492.45] live: 300 frames, 13.5 fps
+[ 1494.99] live: 330 frames, 11.8 fps
+[ 1497.21] live: 360 frames, 13.5 fps
+[ 1499.72] live: 390 frames, 12.0 fps
+[ 1501.94] live: 420 frames, 13.5 fps
+[ 1504.47] live: 450 frames, 11.9 fps
+[ 1506.70] live: 480 frames, 13.4 fps
+[ 1509.25] live: 510 frames, 11.8 fps
+[ 1511.46] live: 540 frames, 13.5 fps
+[ 1514.01] live: 570 frames, 11.8 fps
+[ 1516.22] live: 600 frames, 13.6 fps
+[ 1516.22] stopped after 47.1 s, 600 VC0 frame(s)

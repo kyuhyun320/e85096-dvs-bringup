@@ -1,0 +1,7 @@
+[ 1744.52] S_INPUT 0x10201, sensor size 1920x1080, S_FMT 10-bit on both nodes
+[ 1744.54] ss1 (leader): 16 buffers, 2 plane(s) [2592000, 51200]
+[ 1744.54] ss1vc0: 8 buffers, 2 plane(s) [2592000, 51200]
+[ 1744.54] STREAMON vc0 + leader
+[ 1744.55] queued, sensor stream on
+[ 1768.61] stopped after 23.7 s, 600 VC0 frame(s)
+Benchmark saved: profile-1920x1080-c-fb.csv

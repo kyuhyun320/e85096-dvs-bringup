@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430">
+<rect width="100%" height="100%" fill="#f6f9fc"/>
+<g font-family="Arial,sans-serif" fill="#18344b" font-size="15">
+<text x="32" y="39" text-anchor="start" font-size="24">FHD input | processed frames per second</text>
+<rect x="35" y="61" width="15" height="15" fill="#116195"/>
+<text x="57" y="74" text-anchor="start" font-size="15">FPS</text>
+<text x="76" y="373" text-anchor="end" font-size="15">0.0</text>
+<path d="M84 368 H935" stroke="#cfdae5"/>
+<text x="76" y="307" text-anchor="end" font-size="15">8.3</text>
+<path d="M84 302 H935" stroke="#cfdae5"/>
+<text x="76" y="241" text-anchor="end" font-size="15">16.5</text>
+<path d="M84 236 H935" stroke="#cfdae5"/>
+<text x="76" y="175" text-anchor="end" font-size="15">24.8</text>
+<path d="M84 170 H935" stroke="#cfdae5"/>
+<text x="76" y="109" text-anchor="end" font-size="15">33.1</text>
+<path d="M84 104 H935" stroke="#cfdae5"/>
+<text x="169.0" y="398" text-anchor="middle" font-size="14">V1</text>
+<rect x="108.65" y="266.1070170270666" width="119.69999999999999" height="101.89298297293342" fill="#116195"/>
+<text x="169.0" y="260.1070170270666" text-anchor="middle" font-size="13">12.763</text>
+<text x="339.0" y="398" text-anchor="middle" font-size="14">V2</text>
+<rect x="278.65" y="266.5542712476822" width="119.69999999999999" height="101.44572875231782" fill="#116195"/>
+<text x="339.0" y="260.5542712476822" text-anchor="middle" font-size="13">12.707</text>
+<text x="509.0" y="398" text-anchor="middle" font-size="14">V3</text>
+<rect x="448.65" y="205.65671729335835" width="119.69999999999999" height="162.34328270664165" fill="#116195"/>
+<text x="509.0" y="199.65671729335835" text-anchor="middle" font-size="13">20.335</text>
+<text x="679.0" y="398" text-anchor="middle" font-size="14">V4</text>
+<rect x="618.65" y="130.94281919848396" width="119.69999999999999" height="237.05718080151604" fill="#116195"/>
+<text x="679.0" y="124.94281919848396" text-anchor="middle" font-size="13">29.693</text>
+<text x="849.0" y="398" text-anchor="middle" font-size="14">V5</text>
+<rect x="788.65" y="123.55555555555557" width="119.69999999999999" height="244.44444444444443" fill="#116195"/>
+<text x="849.0" y="117.55555555555557" text-anchor="middle" font-size="13">30.618</text>
+</g></svg>

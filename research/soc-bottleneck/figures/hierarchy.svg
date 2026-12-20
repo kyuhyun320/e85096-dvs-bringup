@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430">
+<rect width="100%" height="100%" fill="#f6f9fc"/>
+<g font-family="Arial,sans-serif" fill="#18344b" font-size="15">
+<text x="32" y="39" text-anchor="start" font-size="24">Dependent access latency | working set in KiB</text>
+<rect x="35" y="61" width="15" height="15" fill="#116195"/>
+<text x="57" y="74" text-anchor="start" font-size="15">ns / access</text>
+<text x="76" y="373" text-anchor="end" font-size="15">0.0</text>
+<path d="M84 368 H935" stroke="#cfdae5"/>
+<text x="76" y="307" text-anchor="end" font-size="15">37.2</text>
+<path d="M84 302 H935" stroke="#cfdae5"/>
+<text x="76" y="241" text-anchor="end" font-size="15">74.4</text>
+<path d="M84 236 H935" stroke="#cfdae5"/>
+<text x="76" y="175" text-anchor="end" font-size="15">111.7</text>
+<path d="M84 170 H935" stroke="#cfdae5"/>
+<text x="76" y="109" text-anchor="end" font-size="15">148.9</text>
+<path d="M84 104 H935" stroke="#cfdae5"/>
+<text x="112.33333333333333" y="398" text-anchor="middle" font-size="14">4</text>
+<rect x="92.21666666666667" y="363.0903661794751" width="39.23333333333333" height="4.90963382052491" fill="#116195"/>
+<text x="169.0" y="398" text-anchor="middle" font-size="14">8</text>
+<rect x="148.88333333333333" y="361.2091377635932" width="39.23333333333333" height="6.790862236406791" fill="#116195"/>
+<text x="225.66666666666666" y="398" text-anchor="middle" font-size="14">16</text>
+<rect x="205.54999999999998" y="363.3722844811954" width="39.23333333333333" height="4.627715518804627" fill="#116195"/>
+<text x="282.3333333333333" y="398" text-anchor="middle" font-size="14">32</text>
+<rect x="262.21666666666664" y="364.14888961423617" width="39.23333333333333" height="3.851110385763851" fill="#116195"/>
+<text x="339.0" y="398" text-anchor="middle" font-size="14">64</text>
+<rect x="318.8833333333333" y="357.83143735618984" width="39.23333333333333" height="10.16856264381017" fill="#116195"/>
+<text x="395.66666666666663" y="398" text-anchor="middle" font-size="14">128</text>
+<rect x="375.54999999999995" y="354.80657809370683" width="39.23333333333333" height="13.193421906293192" fill="#116195"/>
+<text x="452.3333333333333" y="398" text-anchor="middle" font-size="14">256</text>
+<rect x="432.21666666666664" y="352.65761594474463" width="39.23333333333333" height="15.342384055255343" fill="#116195"/>
+<text x="509.0" y="398" text-anchor="middle" font-size="14">512</text>
+<rect x="488.8833333333333" y="333.36482952324536" width="39.23333333333333" height="34.63517047675463" fill="#116195"/>
+<text x="565.6666666666666" y="398" text-anchor="middle" font-size="14">1024</text>
+<rect x="545.55" y="240.87257663495288" width="39.23333333333333" height="127.12742336504712" fill="#116195"/>
+<text x="622.3333333333333" y="398" text-anchor="middle" font-size="14">2048</text>
+<rect x="602.2166666666666" y="191.7124078708237" width="39.23333333333333" height="176.2875921291763" fill="#116195"/>
+<text x="679.0" y="398" text-anchor="middle" font-size="14">4096</text>
+<rect x="658.8833333333333" y="165.94791200731794" width="39.23333333333333" height="202.05208799268206" fill="#116195"/>
+<text x="735.6666666666666" y="398" text-anchor="middle" font-size="14">8192</text>
+<rect x="715.55" y="145.4636218200575" width="39.23333333333333" height="222.5363781799425" fill="#116195"/>
+<text x="792.3333333333333" y="398" text-anchor="middle" font-size="14">16384</text>
+<rect x="772.2166666666666" y="134.24894723904626" width="39.23333333333333" height="233.75105276095374" fill="#116195"/>
+<text x="849.0" y="398" text-anchor="middle" font-size="14">32768</text>
+<rect x="828.8833333333333" y="128.14780965276017" width="39.23333333333333" height="239.85219034723983" fill="#116195"/>
+<text x="905.6666666666666" y="398" text-anchor="middle" font-size="14">65536</text>
+<rect x="885.55" y="123.55555555555557" width="39.23333333333333" height="244.44444444444443" fill="#116195"/>
+</g></svg>

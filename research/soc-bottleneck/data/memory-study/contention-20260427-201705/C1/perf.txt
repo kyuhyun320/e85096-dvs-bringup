@@ -1,0 +1,16 @@
+# started on Mon Apr 27 20:17:37 2026
+
+
+ Performance counter stats for 'taskset -c 2 python3 benchmark/src/ov5647-bench-c-fb.py -W 1920 -H 1080 --live --bench profile -n 600 -b 8':
+
+       23423409557      cycles                           #    1.642 GHz
+        9590328773      instructions                     #    0.41  insn per cycle
+        3738517526      cache-references                 #  262.140 M/sec
+          92962316      cache-misses                     #    2.487 % of all cache refs
+          14261.54 msec task-clock                       #    0.577 CPUs utilized
+               929      context-switches                 #   65.140 /sec
+
+      24.724454598 seconds time elapsed
+
+      13.677157000 seconds user
+       0.348677000 seconds sys

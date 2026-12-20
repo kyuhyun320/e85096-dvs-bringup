@@ -1,0 +1,15 @@
+# started on Mon Apr 27 20:12:05 2026
+
+
+ Performance counter stats for 'system wide':
+
+       95985388913      cycles                           #    0.242 GHz
+       65908879070      instructions                     #    0.69  insn per cycle
+       16731780976      cache-references                 #   42.112 M/sec
+         164745724      cache-misses                     #    0.985 % of all cache refs
+         397319.37 msec cpu-clock                        #    8.000 CPUs utilized
+             34779      context-switches                 #   87.534 /sec
+              2169      cpu-migrations                   #    5.459 /sec
+            611348      page-faults                      #    1.539 K/sec
+
+      49.665921234 seconds time elapsed

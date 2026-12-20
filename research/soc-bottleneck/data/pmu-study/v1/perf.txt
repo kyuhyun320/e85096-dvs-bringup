@@ -1,0 +1,18 @@
+# started on Mon Apr 27 19:55:23 2026
+
+
+ Performance counter stats for 'python3 benchmark/src/ov5647-bench.py -W 1920 -H 1080 --live --bench profile -n 600 -b 8':
+
+       95542845974      cycles                           #    1.990 GHz
+       68993956343      instructions                     #    0.72  insn per cycle
+       17443808469      cache-references                 #  363.242 M/sec
+         151824146      cache-misses                     #    0.870 % of all cache refs
+          48022.55 msec task-clock                       #    0.999 CPUs utilized
+               399      context-switches                 #    8.309 /sec
+                41      cpu-migrations                   #    0.854 /sec
+            620670      page-faults                      #   12.925 K/sec
+
+      48.050027735 seconds time elapsed
+
+      44.515235000 seconds user
+       2.767299000 seconds sys

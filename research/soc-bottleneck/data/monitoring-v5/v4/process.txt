@@ -1,0 +1,190 @@
+Linux 5.10.157-g3b6b9ca51034-dirty (board) 	04/27/26 	_aarch64_	(8 CPU)
+
+21:09:57      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:09:58        -         -   99.00    0.00    0.00    0.00   99.00     1  python3
+
+21:09:57      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:09:58        -         -    247.00      0.00  195512   40044   1.09  python3
+
+21:09:57      UID       PID   cswch/s nvcswch/s  Command
+21:09:58        -         -      0.00      3.00  python3
+
+21:09:58      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:09:59        -         -   99.00    0.00    0.00    0.00   99.00     1  python3
+
+21:09:58      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:09:59        -         -    236.00      0.00  194500   39012   1.07  python3
+
+21:09:58      UID       PID   cswch/s nvcswch/s  Command
+21:09:59        -         -      0.00      1.00  python3
+
+21:09:59      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:00        -         -   98.00    0.00    0.00    0.00   98.00     3  python3
+
+21:09:59      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:00        -         -    248.00      0.00  195512   40068   1.10  python3
+
+21:09:59      UID       PID   cswch/s nvcswch/s  Command
+21:10:00        -         -      0.00      1.00  python3
+
+21:10:00      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:01        -         -   98.00    1.00    0.00    0.00   99.00     3  python3
+
+21:10:00      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:01        -         -    231.00      0.00  194500   39036   1.07  python3
+
+21:10:00      UID       PID   cswch/s nvcswch/s  Command
+21:10:01        -         -      0.00      2.00  python3
+
+21:10:01      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:02        -         -   98.00    1.00    0.00    0.00   99.00     3  python3
+
+21:10:01      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:02        -         -    252.00      0.00  195512   40092   1.10  python3
+
+21:10:01      UID       PID   cswch/s nvcswch/s  Command
+21:10:02        -         -      0.00      1.00  python3
+
+21:10:02      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:03        -         -   98.00    0.00    0.00    0.00   98.00     3  python3
+
+21:10:02      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:03        -         -      7.00      0.00  195512   40092   1.10  python3
+
+21:10:02      UID       PID   cswch/s nvcswch/s  Command
+21:10:03        -         -      0.00      1.00  python3
+
+21:10:03      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:04        -         -   99.00    0.00    0.00    0.00   99.00     3  python3
+
+21:10:03      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:04        -         -      3.00      0.00  195512   40092   1.10  python3
+
+21:10:03      UID       PID   cswch/s nvcswch/s  Command
+21:10:04        -         -      0.00      1.00  python3
+
+21:10:04      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:05        -         -   97.03    0.99    0.00    0.00   98.02     4  python3
+
+21:10:04      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:05        -         -    225.74      0.00  194500   39088   1.07  python3
+
+21:10:04      UID       PID   cswch/s nvcswch/s  Command
+21:10:05        -         -      0.00      2.97  python3
+
+21:10:05      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:06        -         -   98.00    1.00    0.00    0.00   99.00     3  python3
+
+21:10:05      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:06        -         -    252.00      0.00  195512   40144   1.10  python3
+
+21:10:05      UID       PID   cswch/s nvcswch/s  Command
+21:10:06        -         -      0.00      1.00  python3
+
+21:10:06      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:07        -         -   99.00    0.00    0.00    0.00   99.00     3  python3
+
+21:10:06      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:07        -         -      6.00      0.00  195512   40144   1.10  python3
+
+21:10:06      UID       PID   cswch/s nvcswch/s  Command
+21:10:07        -         -      0.00      1.00  python3
+
+21:10:07      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:08        -         -   99.00    0.00    0.00    0.00   99.00     3  python3
+
+21:10:07      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:08        -         -      4.00      0.00  195512   40144   1.10  python3
+
+21:10:07      UID       PID   cswch/s nvcswch/s  Command
+21:10:08        -         -      0.00      1.00  python3
+
+21:10:08      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:09        -         -   97.00    1.00    0.00    0.00   98.00     3  python3
+
+21:10:08      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:09        -         -    233.00      0.00  194500   39144   1.07  python3
+
+21:10:08      UID       PID   cswch/s nvcswch/s  Command
+21:10:09        -         -      0.00      2.00  python3
+
+21:10:09      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:10        -         -   99.00    0.00    0.00    0.00   99.00     3  python3
+
+21:10:09      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:10        -         -    248.00      0.00  195512   40200   1.10  python3
+
+21:10:09      UID       PID   cswch/s nvcswch/s  Command
+21:10:10        -         -      0.00      1.00  python3
+
+21:10:10      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:11        -         -   98.00    1.00    0.00    0.00   99.00     3  python3
+
+21:10:10      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:11        -         -      6.00      0.00  195512   40200   1.10  python3
+
+21:10:10      UID       PID   cswch/s nvcswch/s  Command
+21:10:11        -         -      0.00      1.00  python3
+
+21:10:11      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:12        -         -   99.00    0.00    0.00    0.00   99.00     3  python3
+
+21:10:11      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:12        -         -      4.00      0.00  195512   40200   1.10  python3
+
+21:10:11      UID       PID   cswch/s nvcswch/s  Command
+21:10:12        -         -      0.00      1.00  python3
+
+21:10:12      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:13        -         -   98.00    0.00    0.00    0.00   98.00     3  python3
+
+21:10:12      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:13        -         -      3.00      0.00  195512   40200   1.10  python3
+
+21:10:12      UID       PID   cswch/s nvcswch/s  Command
+21:10:13        -         -      0.00      2.00  python3
+
+21:10:13      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:14        -         -   98.00    1.00    0.00    0.00   99.00     3  python3
+
+21:10:13      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:14        -         -      3.00      0.00  195512   40200   1.10  python3
+
+21:10:13      UID       PID   cswch/s nvcswch/s  Command
+21:10:14        -         -      0.00      1.00  python3
+
+21:10:14      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:15        -         -   98.00    1.00    0.00    0.00   99.00     3  python3
+
+21:10:14      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:15        -         -      4.00      0.00  195512   40200   1.10  python3
+
+21:10:14      UID       PID   cswch/s nvcswch/s  Command
+21:10:15        -         -      0.00      1.00  python3
+
+21:10:15      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:16        -         -   99.00    0.00    0.00    0.00   99.00     3  python3
+
+21:10:15      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:16        -         -      3.00      0.00  195512   40200   1.10  python3
+
+21:10:15      UID       PID   cswch/s nvcswch/s  Command
+21:10:16        -         -      0.00      1.00  python3
+
+21:10:16      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+21:10:17        -         -   98.00    0.00    0.00    0.00   98.00     4  python3
+
+21:10:16      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+21:10:17        -         -      3.00      0.00  195512   40200   1.10  python3
+
+21:10:16      UID       PID   cswch/s nvcswch/s  Command
+21:10:17        -         -      0.00      2.00  python3
+
+Average:      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+Average:        -         -   98.30    0.40    0.00    0.00   98.70     -  python3
+
+Average:      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+Average:        -         -    110.99      0.00  195310   39935   1.09  python3
+
+Average:      UID       PID   cswch/s nvcswch/s  Command
+Average:        -         -      0.00      1.40  python3
